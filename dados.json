@@ -1,7 +1,7 @@
 {
  "evento": "SAENG · AAIFEC Biônicos",
  "aviso": "Os nomes dos times de vôlei são provisórios até a inscrição chegar.",
- "upd": "2026-11-30T23:12:08.061Z",
+ "upd": "2026-11-30T23:26:09.579Z",
  "mods": [
   {
    "id": "futsal",
@@ -25,24 +25,6 @@
      "b": "Trombudo FC",
      "sa": 3,
      "sb": 1
-    },
-    "ECO 26|Engenheiros do Hawai": {
-     "a": "ECO 26",
-     "b": "Engenheiros do Hawai",
-     "sa": 0,
-     "sb": 4
-    },
-    "VELHACOS IFC|Gola Alta FC": {
-     "a": "VELHACOS IFC",
-     "b": "Gola Alta FC",
-     "sa": 2,
-     "sb": 3
-    },
-    "Trombudo FC|ECO 26": {
-     "a": "Trombudo FC",
-     "b": "ECO 26",
-     "sa": 5,
-     "sb": 0
     }
    },
    "ciclo": true,
@@ -68,48 +50,7 @@
     "Aduyar Rafael V Rojas Alfonzo",
     "Jonatas dos Santos"
    ],
-   "res": {
-    "0-1": {
-     "a": "Aduyar Rafael V Rojas Alfonzo",
-     "b": "Jonatas dos Santos",
-     "sa": 2,
-     "sb": 0,
-     "sets": [
-      [
-       11,
-       8
-      ],
-      [
-       11,
-       0
-      ],
-      [
-       null,
-       null
-      ]
-     ]
-    },
-    "1-1": {
-     "a": "Lucas Artner",
-     "b": "Cherles Otto",
-     "sa": 2,
-     "sb": 0,
-     "sets": [
-      [
-       11,
-       4
-      ],
-      [
-       11,
-       9
-      ],
-      [
-       null,
-       null
-      ]
-     ]
-    }
-   },
+   "res": {},
    "sets": 3,
    "pts": 11
   },
@@ -127,28 +68,7 @@
     "Nelson Scarin e Jonatas dos Santos",
     "Guilherme Augusto e Aduyar"
    ],
-   "res": {
-    "Nelson Scarin e Jonatas dos Santos|Guilherme Augusto e Aduyar": {
-     "a": "Nelson Scarin e Jonatas dos Santos",
-     "b": "Guilherme Augusto e Aduyar",
-     "sa": 1,
-     "sb": 2,
-     "sets": [
-      [
-       11,
-       7
-      ],
-      [
-       5,
-       11
-      ],
-      [
-       5,
-       11
-      ]
-     ]
-    }
-   },
+   "res": {},
    "sets": 3,
    "pts": 11
   },
@@ -201,8 +121,32 @@
     "0-0": {
      "a": "Any Carolini Alves Zavaglio",
      "b": "Tomas Drechsler Kitzberger",
-     "sa": null,
-     "sb": null
+     "sa": 0,
+     "sb": 1
+    },
+    "0-3": {
+     "a": "Larissa Gabriel",
+     "b": "Felipe Lopes",
+     "sa": 1,
+     "sb": 2
+    },
+    "0-1": {
+     "a": "Rebecca Ashley Tavares Bicca",
+     "b": "Cremilson Júnior",
+     "sa": 2,
+     "sb": 0
+    },
+    "1-0": {
+     "a": "Tomas Drechsler Kitzberger",
+     "b": "Rebecca Ashley Tavares Bicca",
+     "sa": 0,
+     "sb": 2
+    },
+    "1-1": {
+     "a": "Yuri Kauã Schwartz Melo",
+     "b": "Felipe Lopes",
+     "sa": 1,
+     "sb": 2
     }
    }
   },
