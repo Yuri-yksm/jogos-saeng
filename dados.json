@@ -1,7 +1,7 @@
 {
  "evento": "SAENG · AAIFEC Biônicos",
  "aviso": "Os nomes dos times de vôlei são provisórios até a inscrição chegar.",
- "upd": "2026-11-30T21:00:18.677Z",
+ "upd": "2026-11-30T22:22:36.449Z",
  "mods": [
   {
    "id": "futsal",
@@ -19,7 +19,14 @@
     "Engenheiros do Hawai",
     "VELHACOS IFC"
    ],
-   "res": {},
+   "res": {
+    "Gola Alta FC|Trombudo FC": {
+     "a": "Gola Alta FC",
+     "b": "Trombudo FC",
+     "sa": 3,
+     "sb": 1
+    }
+   },
    "ciclo": true,
    "final": true
   },
