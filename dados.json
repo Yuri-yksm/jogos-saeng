@@ -1,7 +1,7 @@
 {
  "evento": "SAENG · AAIFEC Biônicos",
  "aviso": "Os nomes dos times de vôlei são provisórios até a inscrição chegar.",
- "upd": "2026-11-30T23:41:45.408Z",
+ "upd": "2026-11-30T23:43:38.032Z",
  "mods": [
   {
    "id": "futsal",
@@ -173,7 +173,28 @@
     "Nelson Scarin e Jonatas dos Santos",
     "Guilherme Augusto e Aduyar"
    ],
-   "res": {},
+   "res": {
+    "Nelson Scarin e Jonatas dos Santos|Guilherme Augusto e Aduyar": {
+     "a": "Nelson Scarin e Jonatas dos Santos",
+     "b": "Guilherme Augusto e Aduyar",
+     "sa": 1,
+     "sb": 2,
+     "sets": [
+      [
+       11,
+       7
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ]
+    }
+   },
    "sets": 3,
    "pts": 11
   },
