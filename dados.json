@@ -1,7 +1,7 @@
 {
  "evento": "SAENG · AAIFEC Biônicos",
  "aviso": "Os nomes dos times de vôlei são provisórios até a inscrição chegar.",
- "upd": "2026-11-30T22:23:41.583Z",
+ "upd": "2026-11-30T22:36:07.223Z",
  "mods": [
   {
    "id": "futsal",
@@ -113,10 +113,10 @@
    ],
    "res": {
     "0-2": {
-     "a": "Cremilson Júnior",
+     "a": "Matheus Rodrigues Silva",
      "b": "Yuri Kauã Schwartz Melo",
-     "sa": null,
-     "sb": null
+     "sa": 0,
+     "sb": 2
     },
     "0-0": {
      "a": "Any Carolini Alves Zavaglio",
