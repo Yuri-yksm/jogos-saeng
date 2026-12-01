@@ -1,7 +1,7 @@
 {
  "evento": "SAENG · AAIFEC Biônicos",
  "aviso": "Os nomes dos times de vôlei são provisórios até a inscrição chegar.",
- "upd": "2026-12-01T12:04:34.892Z",
+ "upd": "2026-12-01T12:07:21.211Z",
  "mods": [
   {
    "id": "futsal",
@@ -172,6 +172,46 @@
       [
        3,
        11
+      ]
+     ]
+    },
+    "2-0": {
+     "a": "Aduyar Rafael V Rojas Alfonzo",
+     "b": "Lucas Artner",
+     "sa": 2,
+     "sb": 0,
+     "sets": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       null,
+       null
+      ]
+     ]
+    },
+    "2-1": {
+     "a": "Lucas Eduardo Capareli Liebl",
+     "b": "Iago Luis Maes",
+     "sa": 2,
+     "sb": 0,
+     "sets": [
+      [
+       11,
+       6
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       null,
+       null
       ]
      ]
     }
