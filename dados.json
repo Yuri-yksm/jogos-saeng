@@ -1,7 +1,7 @@
 {
  "evento": "SAENG · AAIFEC Biônicos",
  "aviso": "Os nomes dos times de vôlei são provisórios até a inscrição chegar.",
- "upd": "2026-12-01T12:07:21.211Z",
+ "upd": "2026-12-01T21:55:31.139Z",
  "mods": [
   {
    "id": "futsal",
@@ -395,6 +395,12 @@
     },
     "1-1": {
      "a": "Yuri Kauã Schwartz Melo",
+     "b": "Felipe Lopes",
+     "sa": 1,
+     "sb": 2
+    },
+    "2-0": {
+     "a": "Rebecca Ashley Tavares Bicca",
      "b": "Felipe Lopes",
      "sa": 1,
      "sb": 2
