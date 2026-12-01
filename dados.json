@@ -1,7 +1,7 @@
 {
  "evento": "SAENG · AAIFEC Biônicos",
  "aviso": "Os nomes dos times de vôlei são provisórios até a inscrição chegar.",
- "upd": "2026-12-01T11:45:32.143Z",
+ "upd": "2026-12-01T12:04:34.892Z",
  "mods": [
   {
    "id": "futsal",
@@ -213,6 +213,46 @@
        11
       ]
      ]
+    },
+    "Guilherme Augusto e Aduyar|Iago Maes e Lucas Capareli": {
+     "a": "Guilherme Augusto e Aduyar",
+     "b": "Iago Maes e Lucas Capareli",
+     "sa": 0,
+     "sb": 2,
+     "sets": [
+      [
+       7,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       null,
+       null
+      ]
+     ]
+    },
+    "Iago Maes e Lucas Capareli|Nelson Scarin e Jonatas dos Santos": {
+     "a": "Iago Maes e Lucas Capareli",
+     "b": "Nelson Scarin e Jonatas dos Santos",
+     "sa": 2,
+     "sb": 0,
+     "sets": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       null,
+       null
+      ]
+     ]
     }
    },
    "sets": 3,
@@ -236,7 +276,32 @@
     "Gustavo Langa e Milene Soares de Freitas",
     "Gustavo Teixeira e Leonardo"
    ],
-   "res": {}
+   "res": {
+    "0-1": {
+     "a": "Augusto M. Belarmino e Guilherme Lang",
+     "b": "Yuri Kauã Schwartz Melo e Fabricio Siegel",
+     "sa": 1,
+     "sb": 2
+    },
+    "1-0": {
+     "a": "Felipe Lopes e Larissa Rademaker",
+     "b": "Yuri Kauã Schwartz Melo e Fabricio Siegel",
+     "sa": 2,
+     "sb": 0
+    },
+    "0-2": {
+     "a": "Luan e Kauan",
+     "b": "Gustavo Teixeira e Leonardo",
+     "sa": 2,
+     "sb": 1
+    },
+    "0-3": {
+     "a": "Igor B. Müller e Tiago A. Pruess",
+     "b": "Gustavo Langa e Milene Soares de Freitas",
+     "sa": 2,
+     "sb": 1
+    }
+   }
   },
   {
    "id": "mk11",
