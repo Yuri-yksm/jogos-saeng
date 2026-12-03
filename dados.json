@@ -1,7 +1,7 @@
 {
  "evento": "SAENG · AAIFEC Biônicos",
  "aviso": "Os nomes dos times de vôlei são provisórios até a inscrição chegar.",
- "upd": "2026-12-03T16:06:31.393Z",
+ "upd": "2026-12-03T16:07:07.361Z",
  "mods": [
   {
    "id": "futsal",
@@ -366,6 +366,18 @@
      "b": "Gustavo Langa e Milene Soares de Freitas",
      "sa": 2,
      "sb": 1
+    },
+    "1-1": {
+     "a": "Luan e Kauan",
+     "b": "Igor B. Müller e Tiago A. Pruess",
+     "sa": 1,
+     "sb": 2
+    },
+    "2-0": {
+     "a": "Felipe Lopes e Larissa Rademaker",
+     "b": "Igor B. Müller e Tiago A. Pruess",
+     "sa": 1,
+     "sb": 2
     }
    }
   },
@@ -446,7 +458,14 @@
     "ECO26",
     "BIONICOS IFC"
    ],
-   "res": {}
+   "res": {
+    "0-0": {
+     "a": "ECO26",
+     "b": "BIONICOS IFC",
+     "sa": 2,
+     "sb": 1
+    }
+   }
   }
  ]
 }
